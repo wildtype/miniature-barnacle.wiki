@@ -13,6 +13,6 @@ usermod -a -G namagrup namauser
 
 ### Perl's DBI
 #### Connect to sqlite
-```
+```perl
 my $dbh = DBI->connect("dbi:SQLite:dbname=$dbfile","","");
 ```
