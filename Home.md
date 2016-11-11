@@ -10,3 +10,9 @@ curl -s -I -X METHOD http://alamat
 ```
 usermod -a -G namagrup namauser
 ```
+
+### Perl's DBI
+#### Connect to sqlite
+```
+my $dbh = DBI->connect("dbi:SQLite:dbname=$dbfile","","");
+```
